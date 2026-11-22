@@ -193,7 +193,7 @@
   data_type = {RI and KD},
   peer_reviewed = {no},
   dvrk_site = {UCSD},
-  dvrk_cites = {Chen2025SurgiPoseES and DAmbrosia2024Robust and Hwang2020 and Hwang2020Applying and Kazanzides2014 and Li2020a and Liang2025DifferentiableRP and Lu2022Pose and Moccia2020 and Molnar2020 and Ozguner2020 and Richter2021 and Shinde2024SURESTEPAU and Wu2025ICRA and Wu2026surgcalib and Ye2016 and Zhong2020},
+  dvrk_cites = {Chen2025SurgiPoseES and DAmbrosia2024Robust and Hu2026rendering and Hwang2020 and Hwang2020Applying and Kazanzides2014 and Li2020a and Liang2025DifferentiableRP and Lu2022Pose and Moccia2020 and Molnar2020 and Ozguner2020 and Richter2021 and Shinde2024SURESTEPAU and Wu2025ICRA and Wu2026surgcalib and Ye2016 and Zhong2020},
   date_added = {2026-11-08},
   abstract = {Efficient and robust tracking of surgical robotic instruments is important for robot-assisted minimally invasive surgery, yet remains challenging due to the complexity of surgical scenes and the unconventional geometry of surgical instruments. Keypoint-based approaches are efficient, but their performance depends on reliable feature detection. Improving these detectors with real-world supervision is difficult because accurate real-world annotations are costly to obtain at scale. To address this limitation, we introduce a tracker-guided self-training framework that adapts a model pretrained on synthetic images to unlabeled real-world videos. Given measured robot joint states, an uncertainty-aware EKF recursively corrects the instrument pose and the observable joint angles by comparing projected model features with detected keypoints, shaft boundaries, and mask-derived cues. An RTS smoother subsequently refines the resulting trajectory, which is projected into pseudo-labels for fine-tuning the feature detector without laborious pose annotations. Experiments on real-world videos demonstrate consistent improvements from self-training across all evaluated keypoint metrics, and the resulting model outperforms prior approaches in both accuracy and runtime. The code and data will be released upon publication.},
 }
@@ -1336,6 +1336,23 @@
   keywords = {dvrk_title_abstract},
 }
 
+@misc{Varga2026haply,
+  author = {Varga, Bálint and Fritz, Sebastian and Kiss, Gergely Lorant and Takács, Kristóf and Galambos, Péter},
+  title = {An Open-Source {ROS} 2 Framework for Shared Control in Surgical Teleoperation: Integrating the {Haply} {Inverse3} with the {da Vinci Research Kit}},
+  year = {2026},
+  doi = {10.48550/ARXIV.2611.26485},
+  url = {https://arxiv.org/abs/2611.26485},
+  arxiv = {https://arxiv.org/abs/2611.26485},
+  howpublished = {arXiv preprint arXiv:2611.26485},
+  research_field = {HW and SS and TR},
+  data_type = {KD and RI and SD},
+  peer_reviewed = {no},
+  dvrk_site = {OU},
+  dvrk_cites = {DEttorre2021 and Fontanelli2020 and Kazanzides2014 and Quek2018 and Saracino2019a and Selvaggio2018 and Yilmaz2024IJCARS and YilmazRAL2024},
+  date_added = {2026-11-22},
+  abstract = {Surgical teleoperation deprives surgeons of touch, forcing visual inference of tissue forces; the commercial platforms now restoring force feedback remain closed, preventing open research on haptic shared control. This paper provides a system contribution: it presents an open-source, ROS 2-native framework that integrates the compact, three-degree-of-freedom (3-DOF) Haply Inverse3 haptic device with the da Vinci Research Kit (dVRK). The framework includes a novel mapping strategy that combines 3-DOF translational device input with separately tracked VerseGrip orientation into 6-DOF patient-side manipulator commands. Two virtual-fixture-inspired guidance modes serve as reference implementations to evaluate the framework in a within-subjects user study on a teleoperated hot-wire benchmark task in simulation, and the architecture is further demonstrated on physical dVRK hardware. Relative to unassisted manual control, linear guidance significantly reduced both the number of wire contacts and the task completion time, whereas the progressive-stiffness guidance produced consistent but statistically non-significant trends in the same direction. Subjective ratings of workload, agency, and satisfaction showed favorable descriptive trends for the guidance modes. The results demonstrate the feasibility of haptic shared control with a compact device coupled to the dVRK and provide an openly available, reproducible platform for future research. They further suggest that simpler linear feedback may be more robust for inexperienced operators than more complex profiles.},
+}
+
 @article{Zhou2026towards,
   author = {Haoying Zhou and Hao Yang and Brendan Burkhart and Anton Deguet and Zhonghao Zhang and Loris Fichera and Gregory S. Fischer and Jie Ying Wu and Peter Kazanzides},
   title = {Dynamic Model Identification and Gravity Compensation for the dVRK-Si Patient Side Manipulator},
@@ -1484,6 +1501,23 @@
   abstract = {Learning-based surgical manipulation often relies on accurate pose estimation and large annotated datasets, both of which are hard to obtain in dynamic surgical environments. We propose an end-to-end framework for learning mask-conditioned surgical grasping policies from teleoperated demonstrations. An online SAM+XMem pipeline generates target masks with minimal user input, while synchronized RGB images, masks, robot states, and actions are collected to train an Action Chunking Transformer (ACT) policy. Using RGB images and masks as dual visual streams helps the policy separate appearance from task-relevant spatial cues, improving robustness to occlusion. We evaluate the effectiveness of our method in grasp-centric surgical scenarios, specifically focusing on the Needle Pick task in both the SurRoL simulator and real-world settings. Results show that mask-conditioned input consistently improves task success, highlighting the value of explicit spatial guidance for reliable policy learning in visually challenging surgical scenes.},
 }
 
+@misc{Hu2026rendering,
+  author = {Hu, Hanyang and Liang, Zekai and Richter, Florian and Yip, Michael C.},
+  title = {Real-time Rendering-based Surgical Instrument Tracking via Evolutionary Optimization},
+  year = {2026},
+  doi = {10.48550/ARXIV.2603.11404},
+  url = {https://arxiv.org/abs/2603.11404},
+  arxiv = {https://arxiv.org/abs/2603.11404},
+  howpublished = {arXiv preprint arXiv:2603.11404},
+  research_field = {IM and SS},
+  data_type = {ED and KD and RI and SD},
+  peer_reviewed = {no},
+  dvrk_site = {UCSD},
+  dvrk_cites = {Chen2025SurgiPoseES and DAmbrosia2024Robust and Hwang2020 and Hwang2020Applying and Kazanzides2014 and Li2020a and Liang2025DifferentiableRP and Lin2023Semanticsuper and Lu2021Super and Molnar2020 and Ozguner2020 and Richter2021 and Seita2018a and Wu2025ICRA and Yang2025Instrumentsplattinga and Zhong2020},
+  date_added = {2026-11-22},
+  abstract = {Accurate and efficient tracking of surgical instruments is fundamental for Robot-Assisted Minimally Invasive Surgery. Although vision-based robot pose estimation has enabled markerless calibration without tedious physical setups, reliable tool tracking for surgical robots still remains challenging due to partial visibility and specialized articulation design of surgical instruments. Previous works in the field are usually prone to unreliable feature detections under degraded visual quality and data scarcity, whereas rendering-based methods often struggle with computational costs and suboptimal convergence. In this work, we incorporate CMA-ES, an evolutionary optimization strategy, into a versatile tracking pipeline that jointly estimates surgical instrument pose and joint configurations. Using batch rendering to efficiently evaluate multiple pose candidates in parallel, the method significantly reduces inference time and improves convergence robustness. The proposed framework further generalizes to joint angle-free and bi-manual tracking settings, making it suitable for both vision feedback control and online surgery video calibration. Extensive experiments on synthetic and real-world datasets demonstrate that the proposed method significantly outperforms prior approaches in both accuracy and runtime. Source code and data are available at https://github.com/hanyang-hu/online_dvrk_tracking.},
+}
+
 @inproceedings{Banks2025setup-invariant,
   author = {Alexandre Banks and Richard Cook and Septimiu E. Salcudean},
   title = {Setup-Invariant Augmented Reality for Teaching by Demonstration with Surgical Robots},
@@ -1495,6 +1529,22 @@
   dvrk_site = {UBC},
   date_added = {2026-08-17},
   abstract = {Augmented reality (AR) is an effective tool in robotic surgery education as it combines exploratory learning with three-dimensional guidance. However, existing AR systems require expert supervision and do not account for differences in the mentor and mentee robot configurations. To enable novices to train outside the operating room while receiving expert-informed guidance, we present dV-STEAR: an open-source system that plays back task-aligned expert demonstrations without assuming identical setup joint positions between expert and novice. Pose estimation was rigorously quantified, showing a registration error of 3.86 (SD=2.01)mm. In a user study (N=24), dV-STEAR significantly improved novice performance on tasks from the Fundamentals of Laparoscopic Surgery. In a single-handed ring-over-wire task, dV-STEAR increased completion speed (p=0.03) and reduced collision time (p=0.01) compared to dry-lab training alone. During a pick-and-place task, it improved success rates (p=0.004). Across both tasks, participants using dV-STEAR exhibited significantly more balanced hand use and reported lower frustration levels. This work presents a novel educational tool implemented on the da Vinci Research Kit, demonstrates its effectiveness in teaching novices, and builds the foundation for further AR integration into robot-assisted surgery.},
+}
+
+@phdthesis{Mussin2026simulation,
+  author = {Mussin, Tleukhan},
+  title = {Simulation and Learning for Autonomous Surgical Robotics: From Language-Guided Blood Suction to End-to-End Suturing},
+  school = {University of Alberta},
+  year = {2026},
+  publisher = {University of Alberta Library},
+  doi = {10.7939/85805},
+  url = {https://doi.org/10.7939/85805},
+  research_field = {AU and SS},
+  data_type = {ED and KD and RI and SD},
+  peer_reviewed = {thesis},
+  dvrk_site = {UA},
+  date_added = {2026-11-22},
+  abstract = {Robot-assisted surgery has become increasingly common because it provides surgeons with improved precision, visualization, and dexterity. Existing surgical robots can reduce hand tremor and translate a surgeon's movements into precise instrument motion. However, these systems still depend heavily on direct human control, and their level of autonomous assistance remains limited. Increasing this assistance could reduce surgeons' workload and allow robots to handle repetitive or time-sensitive tasks. Achieving surgical autonomy is inherently more challenging than performing general robotic tasks because surgical environments are highly dynamic, involving deformable tissues and fluids, and require long procedures in which even a small mistake early on may affect everything that follows. Traditional motion-planning approaches can work well in carefully defined settings, but adapting them to a wide range of procedures would require extensive task-specific tuning, making them difficult to scale. Robot learning can reduce this dependence on hand-crafted techniques by learning from demonstrations or experience. However, it is limited by scarce real-world data, costly demonstrations, and the risks of trial-and-error training on physical tissue. This thesis therefore focuses on extending realistic surgical simulators and applying robot learning methods within these environments. The work considers blood suction in a changing soft tissue and fluid environment and suturing through deformable tissue. The first part investigates language-guided blood suction using vision-language-action (VLA) policies trained in simulation. The policies generate suction trajectories from natural-language instructions without requiring separate controllers for each command. The simulator is further extended to include deformable tissue, cutting, blood flow, and suction, enabling comparison between VLA models and a language-conditioned ACT policy. Results are promising, although the cutting and blood-flow scenarios still require physical validation. The second part builds on the existing GPU-accelerated CRESSim-MPM soft-tissue engine by adding a PBD suture model and two-way coupling between the suture and MPM tissue. Reinforcement-learning agents trained entirely in the resulting environment learn needle insertion, driving, and extraction, achieving 80% success for insertion and 68% for extraction under the strictest evaluation threshold. These results demonstrate the extended simulator's potential as a platform for robotic suturing research. The final part further extends this platform to autonomous end-to-end suturing using a hierarchical five-phase framework. Comparing ACT with asymmetric Residual Fine-Tuning (aResFiT), aResFiT completes 38 of 50 phase trials, compared with 29 of 50 for the original imitation-learning policies, while reducing entry and exit errors. Initial transfer to a physical da Vinci Research Kit also demonstrates that simulation-trained policies can transfer to real hardware, while still some sim-to-real challenges remain. Overall, this thesis contributes extensions to surgical simulation environments and learning frameworks for language-guided blood suction and multi-phase suturing. The results support simulation-first development while showing that physical validation, broader randomization, improved calibration, and learning methods that correct motion are required before clinical usage.},
 }
 
 @misc{Hu2026ssp,
@@ -1627,6 +1677,24 @@
   abstract = {In robot-assisted minimally invasive surgery, optimal camera positioning is crucial for effective visualization and manipulation of tissues, which impacts the success of procedures. Traditional camera control can increase cognitive workload, lead to suboptimal camera viewpoints, and complicate surgical tasks. We propose an autonomous camera system that uses situational awareness and real-time prediction of user intent from kinematic data, and adjusts the camera position dynamically during a simulated suturing task. Such a system reduces the need to manually adjust the camera, allowing users to stay focused on the procedure. We demonstrated the framework in a user study with eight non-expert participants. They used the da Vinci Research Kit to control a simulated camera and instruments in a suturing task. We compared the performances in the suturing task with the autonomous and the teleoperated camera control. The autonomous system reduced execution time by 43% , shortened path length by 30% , and decreased completion cost by 35%. These results serve as a proof of concept for a situationally aware camera system and suggest that autonomous camera control can improve efficiency and simplify surgical workflow.},
 }
 
+@inproceedings{Lie2025imitation,
+  author = {Lie, Sefvia and Ataka, Ahmad and Cahyadi, Adha Imam},
+  title = {An Imitation Learning Approach to Needle Picking Task Automation on {SurRoL} Platform},
+  booktitle = {2025 17th International Conference on Information Technology and Electrical Engineering (ICITEE)},
+  year = {2025},
+  pages = {1--6},
+  month = {oct},
+  publisher = {IEEE},
+  doi = {10.1109/icitee66631.2025.11338227},
+  url = {https://doi.org/10.1109/icitee66631.2025.11338227},
+  research_field = {AU and SS},
+  data_type = {KD and SD},
+  peer_reviewed = {yes},
+  dvrk_cites = {Sen2016 and Wilcox2021LearningTL},
+  date_added = {2026-11-22},
+  abstract = {The rapid advancement of medical robotics has created a demand for adaptive automation of tasks such as needle picking to reduce clinicians’ workload. This study evaluates imitation learning (IL) models, specifically Behavioral Cloning (BC) and Dataset Aggregation (DAgger) using Multi-Layer Perceptron (MLP) and Long Short-Term Memory (LSTM) architectures for automated needle picking in the Surgical Robot Learning (SurRoL) simulation environment. Expert demonstration data were collected and used to train and optimize models, with performance measured by success rate and episode return. Results indicate that BC with LSTM achieved the highest average success rate (84%), with increased demonstration episodes improving most configurations. DAgger, despite its complexity, did not consistently outperform BC. These findings highlight the importance of model architecture, algorithm selection, and data quantity for effective IL in medical robotic manipulation.},
+}
+
 @inproceedings{Ou2025Cressimmpm,
   author = {Ou, Yafei and Tavakoli, Mahdi},
   title = {CRESSim–MPM: A Material Point Method Library for Surgical Soft Body Simulation with Cutting and Suturing},
@@ -1736,6 +1804,7 @@
   peer_reviewed = {yes},
   dvrk_site = {ICL and UL},
   dvrk_dataset = {SurgRIPE},
+  dvrk_cites = {Allan2018a and Cartucho2021Enhanced and Cui2022CaveatsOT and Kazanzides2014 and Li2020a and Wang2018c and Wang2022Autonomous},
   date_added = {2026-11-18},
   abstract = {Accurate instrument pose estimation is a crucial step towards the future of robotic surgery, enabling applications such as autonomous surgical task execution. Vision-based methods for surgical instrument pose estimation provide a practical approach to tool tracking, but they often require markers to be attached to the instruments. Recently, more research has focused on the development of marker-less methods based on deep learning. However, acquiring realistic surgical data, with ground truth instrument poses, required for deep learning training, is challenging. To address the issues in surgical instrument pose estimation, we introduce the Surgical Robot Instrument Pose Estimation (SurgRIPE) challenge, hosted at the 26th International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI) in 2023. The objectives of this challenge are: (1) to provide the surgical vision community with realistic surgical video data paired with ground truth instrument poses, and (2) to establish a benchmark for evaluating markerless pose estimation methods. The challenge led to the development of several novel algorithms that showcased improved accuracy and robustness over existing methods. The performance evaluation study on the SurgRIPE dataset highlights the potential of these advanced algorithms to be integrated into robotic surgery systems, paving the way for more precise and autonomous surgical procedures. The SurgRIPE challenge has successfully established a new benchmark for the field, encouraging further research and development in surgical robot instrument pose estimation.},
 }

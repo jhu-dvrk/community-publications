@@ -109,6 +109,20 @@
   abstract = {BACKGROUND: Surgical skill assessment relies on in-person observation by expert surgeons, which is time-consuming and subjective. Therefore, an automated objective surgical skill assessment system that could discriminate between surgeons with different levels of expertise would be helpful for surgeon training. MATERIALS AND METHODS: In this paper, we propose a multimodal surgical skill classification framework, which contains a combination of video and kinematic classifiers. We present a 3D Convolutional Neural Network (CNN)-based video classifier and a 1D CNN-based kinematic classifier. Furthermore, we apply Class Activation Map (CAM) to provide an explainability of the model in decision-making process. We conduct the experiments on the public datasets JIGSAWS and ROSMA. JIGSAWS contains 108 trials, and it is collected from 8 surgeons with different surgical skill level. ROSMA contains 206 trials, and it is recorded from 12 subjects. RESULTS: The experimental results have shown that our framework has achieved the comparable performance on the two public datasets. The proposed multimodal learning framework outperforms single-modality in most surgical tasks. CONCLUSION: This study contributes a multimodal learning approach for automatic robotic surgical skill evaluation with kinematic data and video data. It also explains the model in decision-making process using CAM.},
 }
 
+@misc{Cui2026onthefly,
+  author = {Cui, Zejian and Rodriguez y Baena, Ferdinando},
+  title = {On-the-fly hand-eye calibration for the {da Vinci} surgical robot},
+  year = {2026},
+  doi = {10.48550/ARXIV.2601.14871},
+  url = {https://arxiv.org/abs/2601.14871},
+  arxiv = {https://arxiv.org/abs/2601.14871},
+  howpublished = {arXiv preprint arXiv:2601.14871},
+  peer_reviewed = {no},
+  datasets = {Wu2025ICRA},
+  date_added = {2026-11-22},
+  abstract = {In Robot-Assisted Minimally Invasive Surgery (RMIS), accurate tool localization is crucial to ensure patient safety and successful task execution. However, this remains challenging for cable-driven robots, such as the da Vinci robot, because erroneous encoder readings lead to pose estimation errors. In this study, we propose a calibration framework to produce accurate tool localization results through computing the hand-eye transformation matrix on-the-fly. The framework consists of two interrelated algorithms: the feature association block and the hand-eye calibration block, which provide robust correspondences for key points detected on monocular images without pre-training, and offer the versatility to accommodate various surgical scenarios by adopting an array of filter approaches, respectively. To validate its efficacy, we test the framework extensively on publicly available video datasets that feature multiple surgical instruments conducting tasks in both in vitro and ex vivo scenarios, under varying illumination conditions and with different levels of key point measurement accuracy. The results show a significant reduction in tool localization errors under the proposed calibration framework, with accuracies comparable to other state-of-the-art methods while being more time-efficient.},
+}
+
 @misc{Yang2026instrumentsplatting,
   author = {Yang, Shuojue and Wu, Zijian and Liao, Chengjiaao and Li, Qian and Shen, Daiyun and Low, Chang Han and Salcudean, Septimiu E. and Jin, Yueming},
   title = {{Instrument-Splatting++}: Towards Controllable Surgical Instrument Digital Twin Using Gaussian Splatting},
@@ -135,6 +149,20 @@
   datasets = {Consortium2026open-h-embodiment and Oh2024ExpandedCR},
   date_added = {2026-11-18},
   abstract = {Few foundation models exist for robot-assisted surgery, partly because large robotic-surgery video corpora are difficult to assemble and existing models are evaluated mostly on laparoscopic benchmarks. Further, most existing models are evaluated on a small set of public benchmarks, mostly focused on laparoscopic surgery. We present OmniRAS, a family of 1B- and 2B-parameter V-JEPA-2.1 encoders for robot-assisted surgery, and detail their training. First, we release two densely annotated robotic-cholecystectomy datasets: OmniRAS-PR and a multi-label YT-Chole tool-verb-target task, the first triplet-style annotation for robotic cholecystectomy, together with splits, probe protocols, and an inter-rater study validating the shared phase ontology. Second, we document continued pretraining at up to 256 compute nodes with global batch 6,144 over 19 sources totaling approximately 2,650 hours of surgical video, 51% robotic, and analyze compute and data composition. Third, we evaluate against raw V-JEPA-2.1 and specialized surgical models on six tasks spanning triplet, phase, and step recognition, action segmentation, and detection, under frozen-encoder and final-four-block fine-tuning regimes. Across three seeds, this yields 254 downstream runs, including 109 with partial backbone fine-tuning. The best OmniRAS models achieve the strongest adapted results across all task families, while frozen differences are smaller.},
+}
+
+@misc{Lee2026refin3r,
+  author = {Lee, Jongmin and Kim, Jaeyeong and Kim, Seungryong},
+  title = {{Refin3R}: Geometry-Guided Refinement for Feed-Forward {3D} Reconstruction},
+  year = {2026},
+  doi = {10.48550/ARXIV.2611.23051},
+  url = {https://arxiv.org/abs/2611.23051},
+  arxiv = {https://arxiv.org/abs/2611.23051},
+  howpublished = {arXiv preprint arXiv:2611.23051},
+  peer_reviewed = {no},
+  datasets = {Caccianiga2026mvdvrk},
+  date_added = {2026-11-22},
+  abstract = {Feed-forward 3D reconstruction models predict dense point maps from multiple images in a single pass. Without explicit geometric constraints, however, their predictions are often inconsistent across views and lack fine-grained precision. Recent methods incorporate geometric priors such as camera pose or depth, but use them merely as auxiliary inputs, process each view independently, or refine the geometry only where the priors are available. We present Refin3R, which refines feed-forward point maps with Structure-from-Motion (SfM) points, propagating SfM geometry over the image grid. In its dual-branch architecture, a 2D branch extends SfM geometry beyond its coverage using geometry-aware backbone features, while a 3D branch reasons over the SfM points of all views, capturing multi-view structure that the image grid alone cannot represent. The two branches exchange information bidirectionally to jointly refine each view, yielding dense and accurate point maps. Across ScanNet++, ETH3D, Tanks&Temples, and out-of-domain human and surgical scenes, Refin3R consistently outperforms feed-forward and geometry-guided methods in point map accuracy while running faster than the strongest geometry-guided baseline.},
 }
 
 @misc{Liu2026surgcast,

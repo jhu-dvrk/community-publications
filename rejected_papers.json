@@ -206,5 +206,9 @@
   {
     "doi": "10.5281/zenodo.22046712",
     "title": "Composing and Hardening a Single Decision Token: A Pre-Registered Characterization of Inference-Time Channel Fusion, Its Envelope, and a Cheap Noise-Robust Head"
+  },
+  {
+    "doi": "10.1016/j.bmi.2026.100029",
+    "title": "A blueprint for robotic surgery: From algorithmic control to embodied intelligence"
   }
 ]
