@@ -58,6 +58,23 @@
   abstract = {Generative simulation for surgical robotics still lacks real-time interaction. Physical-robot experiments, often involving animal or cadaver labs, are time-consuming, costly, and difficult to reproduce, while classical simulators struggle to capture photorealistic appearance and deformable-tissue dynamics. We address this gap with Cosmos-H-Dreams, an integrated real-time surgical world-model system combining an action-conditioned generative model, a teacher-to-student distillation recipe, and a deployment stack built on the NVIDIA FlashDreams streaming-inference library. Starting from Cosmos-H-Surgical-Simulator, a multi-embodiment action-conditioned surgical video world model fine-tuned on the large-scale Open-H-Embodiment corpus, we post-train this checkpoint on embodiment- and procedure-specific data. By distilling the resulting bidirectional teacher into a causal, few-step student with Self Forcing, we turn a passive video generator into a controllable surgical simulator that streams at roughly 160 inference FPS on a single NVIDIA RTX PRO 6000 Blackwell workstation GPU. Crucially, Cosmos-H-Dreams is controller-agnostic: any interface that emits a stream of robot kinematics can drive it. We demonstrate live control through a browser keyboard over WebRTC, a Meta Quest headset over WebXR, a commercial surgical robot console such as CMR Surgical's Versius, and learned policies operating in closed loop. To our knowledge, this is the first interactive surgical world model supporting live human and policy control. Human operators and policies alike can act inside the synthesized world and observe the consequences in real time. We release Cosmos-H-Dreams as an open surgical simulation platform.},
 }
 
+@inproceedings{Wei2026midpose,
+  author = {Wei, Wenhua and Mennillo, Laurent and Mao, Zhehua and Wijekoon, Anjana and Feeny, Kendall and Khan, Danyal Zaman and Mazomenos, Evangelos B. and Stoyanov, Danail and Marcus, Hani J. and Bano, Sophia},
+  title = {{MID-POSE}: Multi-Instrument Detection and Pose Estimation in Endoscopic Surgery},
+  booktitle = {Proceedings of The 9th International Conference on Medical Imaging with Deep Learning},
+  year = {2026},
+  volume = {315},
+  pages = {1095--1114},
+  month = {jul},
+  publisher = {PMLR},
+  url = {https://proceedings.mlr.press/v315/wei26a.html},
+  openaccesspdf = {https://raw.githubusercontent.com/mlresearch/v315/main/assets/wei26a/wei26a.pdf},
+  peer_reviewed = {yes},
+  datasets = {Wu2025ICRA},
+  date_added = {2026-11-29},
+  abstract = {Reliable perception of surgical instruments is a key prerequisite for intraoperative guidance, context-aware assistance, and workflow analysis in minimally invasive surgery (MIS). This is particularly challenging in skull base procedures, where narrow anatomical corridors, frequent occlusions, specular highlights, and visually similar instruments make multi-class detection and 2D pose estimation difficult. We address joint instrument detection and keypoint-based pose estimation from monocular endoscopic videos and introduce MID-POSE, a dual-head architecture that couples a high-resolution HRNetV2p encoder with a class-agnostic dense detection-pose head and a Multi-level Instrument Classification (MIC) head which operates on RoI-aligned multi-level features. To support this task, we construct the PitSurg dataset from 26 clinical procedures, providing seven instrument classes with bounding boxes and detailed 2D keypoints. Using YOLOv8x-pose as our strongest baseline, which in our tasks outperforms YOLO11x-pose, MID-POSE improves Det/Pose AP50-95 on PitSurg from 59.4/63.1 to 77.5/78.5 and on the robotic SurgPose dataset from 47.9/61.1 to 62.7/71.4. Qualitative analysis shows that high-resolution features sharpen localisation and keypoint placement, while the RoI classifier reduces misclassifications and spurious background detections, indicating that the proposed architecture and dataset provide an effective basis for robust multi-instrument perception in MIS.},
+}
+
 @misc{Jing2026dense,
   author = {Jing, Chenyan and Ding, Hao and Seenivasan, Lalithkumar and López, Jacob M. Delgado and Unberath, Mathias},
   title = {Dense Structural Priors for Sparse Functional Landmark Localization in Surgical Videos},
@@ -137,6 +154,34 @@
   abstract = {High-quality and controllable digital twins of surgical instruments are critical for Real2Sim in robot-assisted surgery, as they enable realistic simulation, synthetic data generation, and perception learning under novel poses. We present Instrument-Splatting++, a monocular 3D Gaussian Splatting (3DGS) framework that reconstructs surgical instruments as a fully controllable Gaussian asset with high fidelity. Our pipeline starts with part-wise geometry pretraining that injects CAD priors into Gaussian primitives and equips the representation with part-aware semantic rendering. Built on the pretrained model, we propose a semantics-aware pose estimation and tracking (SAPET) method to recover per-frame 6-DoF pose and joint angles from unposed endoscopic videos, where a gripper-tip network trained purely from synthetic semantics provides robust supervision and a loose regularization suppresses singular articulations. Finally, we introduce Robust Texture Learning (RTL), which alternates pose refinement and robust appearance optimization, mitigating pose noise during texture learning. The proposed framework can perform pose estimation and learn realistic texture from unposed videos. We validate our method on sequences extracted from EndoVis17/18, SAR-RARP, and an in-house dataset, showing superior photometric quality and improved geometric accuracy over state-of-the-art baselines. We further demonstrate a downstream keypoint detection task where unseen-pose data augmentation from our controllable instrument Gaussian improves performance.},
 }
 
+@misc{Zhou2026kinestate,
+  author = {Zhou, Rulin and Ma, Yujie and Tang, Rui and Song, Qiujie and Liu, Wanhao and Ma, Guoheng and Shao, Liangjing and Wang, An and Ren, Hongliang},
+  title = {{KineState-SWAM}: A Surgical World Action Model with Explicit Kinematics and Causal Interaction Dynamics},
+  year = {2026},
+  doi = {10.48550/ARXIV.2611.28871},
+  url = {https://arxiv.org/abs/2611.28871},
+  arxiv = {https://arxiv.org/abs/2611.28871},
+  howpublished = {arXiv preprint arXiv:2611.28871},
+  peer_reviewed = {no},
+  datasets = {Hansen_2026},
+  date_added = {2026-11-29},
+  abstract = {Existing surgical world models often leave implicit how instrument motion drives localized tissue responses and how interaction history informs subsequent actions. We introduce KineState-SWAM, a surgical world-action model coupling action prediction and video generation through a persistent interaction state, separating kinematically determined instrument motion from learned scene evolution. A flow-matching policy predicts joint trajectories conditioned on interaction state, robot configuration, and task instruction. Kinematic Geometry Conditioning converts these trajectories into surface-motion tokens and spatially aligned instrument renderings using calibrated URDF kinematics. Causal Interaction Dynamics recurrently updates the state through geometry-guided attention and motion-aligned feature transport, carrying interaction history into subsequent action predictions without intermediate video synthesis. The State-Geometry Adapter combines state-dependent spatial modulation with localized geometric residuals to guide video generation. Interaction-aware supervision emphasizes tissue responses near instrument working regions. We introduce dVRK-Chole5.2k, comprising 5,255 videos spanning 17 surgical tasks. Experiments demonstrate improved action accuracy and video fidelity over evaluated baselines within matched action-conditioning settings. Ablations support preserving and transporting interaction states for long-horizon prediction.},
+}
+
+@misc{Jawaid2026nat,
+  author = {Jawaid, Ahad and Swerdlow, Alexander and Xiang, Yu},
+  title = {{NAT}: Scaling Causal Neural Action Tokenizers Across Embodiments},
+  year = {2026},
+  doi = {10.48550/ARXIV.2611.28873},
+  url = {https://arxiv.org/abs/2611.28873},
+  arxiv = {https://arxiv.org/abs/2611.28873},
+  howpublished = {arXiv preprint arXiv:2611.28873},
+  peer_reviewed = {no},
+  datasets = {Consortium2026open-h-embodiment},
+  date_added = {2026-11-29},
+  abstract = {Action tokenizers let robot policies treat control as autoregressive next-token prediction. As these policies are trained on larger and more diverse datasets, they will need a universal tokenizer that can encode actions from many embodiments and data sources, including ones it has not seen. We study action tokenization at scale, training on 49k hours of action data from real-world robots, handheld grippers, simulation, and humans. We introduce Neural Action Tokenizer (NAT), a causal tokenizer whose decoder lets actions be executed as their tokens are generated. Across four simulation benchmarks, NAT outperforms FAST and prior neural action tokenizers when tokenizing unseen robot embodiments, and in vision-language-action models it outperforms FAST+ across four benchmarks and on a real robot when acting through its tokens. NAT tokens also close the performance gap to a flow-matching action head on some benchmarks while lowering the inference latency for first actions. Our experiments also find that robot data may not be necessary to learn an effective action space: a NAT trained only on human hand motion performs close to tokenizers trained on robot data.},
+}
+
 @misc{Borgioli2026omniras,
   author = {Borgioli, Leonardo and Getty, Neil and Xiu, Wenli and Cassiani, Jessica and Ducas, Alvaro and Orda, Carlos Agustin and Waris, Hira and Xia, Fangfang and Stevens, Rick and Giulianotti, Pier Cristoforo and Zefran, Milos},
   title = {{OmniRAS}: Standardizing Foundation Model Training and Evaluation in Robot-Assisted Surgery},
@@ -177,6 +222,20 @@
   datasets = {Consortium2026open-h-embodiment and Wu2025ICRA},
   date_added = {2026-11-18},
   abstract = {Surgical world models must turn prospective robot actions into visually faithful, structurally consistent instrument motion. We introduce SurgCast, which predicts future instrument skeletons from current structure, robot state, and future actions, then uses the forecast to control video generation. Dual-path injection combines skeleton geometry with derived, instrument-specific motion descriptors through geometric residuals and conditioning modulation. Both paths complement native action conditioning and are retained in a four-step causal student. On SutureBot and SRTH-Porcine-Cholei, the teacher and student improve all seven reported quality and instrument-consistency metrics over their respective direct-action baselines; teacher FVD decreases by 37.6% and 67.3%. Ablations show that future actions improve skeleton prediction and that combining both injection paths performs best across all six metrics under predicted skeletons. These results support using predicted articulated structure and its motion semantics as a control interface for surgical video prediction. Project videos and examples are available at https://surgcast.netlify.app/.},
+}
+
+@misc{Wang2026tactus,
+  author = {Wang, Lurui and Ding, Hao and Yu, Chenhao and Jing, Chenyan and Xu, Jiru and Zuo, Ruoqi and Mei, Liwei and Liu, Chang and Seenivasan, Lalithkumar and Unberath, Mathias},
+  title = {{TACTUS}: Unifying Surgical Action Understanding in Time and Space},
+  year = {2026},
+  doi = {10.48550/ARXIV.2611.31956},
+  url = {https://arxiv.org/abs/2611.31956},
+  arxiv = {https://arxiv.org/abs/2611.31956},
+  howpublished = {arXiv preprint arXiv:2611.31956},
+  peer_reviewed = {no},
+  datasets = {Oh2023ComprehensiveRC and Oh2024ExpandedCR},
+  date_added = {2026-11-29},
+  abstract = {Advancing surgical automation requires a comprehensive spatio-temporal understanding of how instruments act on tissue throughout an action. Existing surgical benchmarks, however, largely define supervision through task-specific targets, leaving the relationships between action semantics, instrument motion, and tissue interaction incompletely specified. To address this limitation, we introduce TACTUS (Tool, Action, Contact and Trajectory Understanding in Surgery), a new dataset and benchmark that establishes a unified annotation framework for complete surgical actions. The framework jointly specifies tool and action identities, nested action and interaction windows, instrument-specific landmark trajectories, and tissue-region tracks. To construct these annotations at scale, we develop a two-tier pipeline combining human annotation, point tracking, and model-generated spatial prompts. Using this pipeline, we re-annotate 141 videos from five public sources, producing 22,995 action clips spanning 2.9 million frames. The dataset comprises 15,668 Gold clips with human spatial prompts followed by review and re-checking, and 7,327 Silver clips combining human semantic and temporal annotations with model-generated spatial prompts. We further introduce TactusNet, the companion reference network, to benchmark semantic, temporal, and spatial prediction from shared video features. Across TactusNet and 13 published baselines, tool-action accuracy reaches 95.8% with per-head encoder fine-tuning, while the best temporal recall and contact Dice reach 46.6% at temporal IoU 0.7 and 0.351, respectively. Moreover, adding Silver improves the default TactusNet's pair accuracy from 93.8% to 95.5%. Together, these contributions establish a foundation for learning and evaluating the instrument-tissue interactions underlying future surgical automation.},
 }
 
 @inproceedings{Liu2025keypoint,
