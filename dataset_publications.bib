@@ -126,6 +126,20 @@
   abstract = {BACKGROUND: Surgical skill assessment relies on in-person observation by expert surgeons, which is time-consuming and subjective. Therefore, an automated objective surgical skill assessment system that could discriminate between surgeons with different levels of expertise would be helpful for surgeon training. MATERIALS AND METHODS: In this paper, we propose a multimodal surgical skill classification framework, which contains a combination of video and kinematic classifiers. We present a 3D Convolutional Neural Network (CNN)-based video classifier and a 1D CNN-based kinematic classifier. Furthermore, we apply Class Activation Map (CAM) to provide an explainability of the model in decision-making process. We conduct the experiments on the public datasets JIGSAWS and ROSMA. JIGSAWS contains 108 trials, and it is collected from 8 surgeons with different surgical skill level. ROSMA contains 206 trials, and it is recorded from 12 subjects. RESULTS: The experimental results have shown that our framework has achieved the comparable performance on the two public datasets. The proposed multimodal learning framework outperforms single-modality in most surgical tasks. CONCLUSION: This study contributes a multimodal learning approach for automatic robotic surgical skill evaluation with kinematic data and video data. It also explains the model in decision-making process using CAM.},
 }
 
+@misc{Shi2026actions,
+  author = {Shi, Haoran and Wu, Zhixin and Zheng, Chenxi and Xu, Cheng and Huang, Qiang and He, Shengfeng and Xu, Yangyang and Yu, Jun},
+  title = {From Actions to Reactions: Learning Instrument-Conditioned Tissue Geometry for Surgical World Modeling},
+  year = {2026},
+  doi = {10.48550/ARXIV.2611.39936},
+  url = {https://arxiv.org/abs/2611.39936},
+  arxiv = {https://arxiv.org/abs/2611.39936},
+  howpublished = {arXiv preprint arXiv:2611.39936},
+  peer_reviewed = {no},
+  datasets = {Consortium2026open-h-embodiment},
+  date_added = {2026-12-05},
+  abstract = {Surgical world models predict future surgical observations from visual history and instrument actions, supporting surgical simulation and robot learning. However, existing approaches often prioritize instrument motion and visual fidelity, leaving the resulting tissue reactions implicit in video synthesis. We present SurgReact, a surgical world model that explicitly models tissue reactions before generating future video. Our key idea is to predict tissue responses as pointmaps, allowing deformation to be directly learned and supervised before appearance synthesis. SurgReact first forecasts instrument trajectories and transports the observed instrument surface to construct future instrument pointmaps. An action-conditioned tissue reaction predictor then combines future instrument geometry with historical tissue observations, constructs a geometric reference, and learns coordinate refinements to capture how tissue reacts to instrument motion. The resulting pointmaps guide video generation, while teacher--student distillation helps the generator use imperfect predicted geometry. Experiments demonstrate state-of-the-art video quality and instrument--tissue interaction fidelity on the evaluated benchmarks. Furthermore, SurgReact-generated data improves downstream policy performance, demonstrating its value as a source of training experience for robot learning.},
+}
+
 @misc{Cui2026onthefly,
   author = {Cui, Zejian and Rodriguez y Baena, Ferdinando},
   title = {On-the-fly hand-eye calibration for the {da Vinci} surgical robot},
@@ -208,6 +222,20 @@
   datasets = {Caccianiga2026mvdvrk},
   date_added = {2026-11-22},
   abstract = {Feed-forward 3D reconstruction models predict dense point maps from multiple images in a single pass. Without explicit geometric constraints, however, their predictions are often inconsistent across views and lack fine-grained precision. Recent methods incorporate geometric priors such as camera pose or depth, but use them merely as auxiliary inputs, process each view independently, or refine the geometry only where the priors are available. We present Refin3R, which refines feed-forward point maps with Structure-from-Motion (SfM) points, propagating SfM geometry over the image grid. In its dual-branch architecture, a 2D branch extends SfM geometry beyond its coverage using geometry-aware backbone features, while a 3D branch reasons over the SfM points of all views, capturing multi-view structure that the image grid alone cannot represent. The two branches exchange information bidirectionally to jointly refine each view, yielding dense and accurate point maps. Across ScanNet++, ETH3D, Tanks&Temples, and out-of-domain human and surgical scenes, Refin3R consistently outperforms feed-forward and geometry-guided methods in point map accuracy while running faster than the strongest geometry-guided baseline.},
+}
+
+@misc{Rajic2026scaffold3d,
+  author = {Rajič, Frano and Chen, Yutong and Xu, Haofei and Pataki, Zador and Pollefeys, Marc and Tang, Siyu},
+  title = {{Scaffold3D}: {SfM}-Conditioned Pointmap Prediction for Multi-View {3D} Reconstruction},
+  year = {2026},
+  doi = {10.48550/ARXIV.2611.41905},
+  url = {https://arxiv.org/abs/2611.41905},
+  arxiv = {https://arxiv.org/abs/2611.41905},
+  howpublished = {arXiv preprint arXiv:2611.41905},
+  peer_reviewed = {no},
+  datasets = {Caccianiga2026mvdvrk},
+  date_added = {2026-12-05},
+  abstract = {Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence filtering and optimization. To propagate this globally consistent SfM scaffold into dense geometry, we introduce Scaffold3D, an SfM-conditioned reconstruction framework that injects image patch-aligned SfM point tokens into a pairwise feed-forward pointmap predictor. Our approach preserves image-token reasoning while using explicit SfM structure to condition dense prediction. Because Scaffold3D predicts pairwise pointmaps in local frames, we fuse them with global alignment and an SfM anchoring term. Scaffold3D achieves stronger overall performance than feed-forward reconstruction models, point-token propagation, depth-completion baselines, and recent geometry-conditioned models on standard benchmarks (ScanNet++, ETH3D, and Tanks&Temples) and out-of-domain MV-dVRK, and is competitive on 4D-DRESS. On standard benchmarks, gains over point-token propagation are especially clear in low- and no-overlap regions. Our pipeline, built around a two-view SfM-conditioned pointmap predictor, outperforms several off-the-shelf multi-view geometry-conditioned baselines. Together, these results establish SfM-scaffold conditioning as a practical interface between learned pointmap prediction and classical geometric optimization. Project page available at https://ethz-vlg.github.io/scaffold3d.},
 }
 
 @misc{Liu2026surgcast,
