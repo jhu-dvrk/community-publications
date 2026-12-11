@@ -15,7 +15,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dataset Publications - dVRK Community Publications</title>
-    <meta name="description" content="Publications enabled by shared da Vinci Research Kit (dVRK) datasets.">
+    <meta name="description" content="Publications enabled by shared da Vinci Research Kit (dVRK) datasets and simulators.">
     <link rel="canonical" href="https://jhu-dvrk.github.io/community-publications/datasets.html">
     <link rel="icon" type="image/png" href="dvrk-logo.png">
 
@@ -23,7 +23,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://jhu-dvrk.github.io/community-publications/datasets.html">
     <meta property="og:title" content="Dataset Publications - dVRK Community Publications">
-    <meta property="og:description" content="Publications enabled by shared da Vinci Research Kit (dVRK) datasets.">
+    <meta property="og:description" content="Publications enabled by shared da Vinci Research Kit (dVRK) datasets and simulators.">
     <meta property="og:image" content="https://jhu-dvrk.github.io/community-publications/dvrk-logo.png">
 
     <!-- Twitter -->
@@ -54,7 +54,7 @@
                     <img src="dvrk-logo.png" alt="dVRK Logo" class="logo">
                     <h1>Community Publications</h1>
                 </div>
-                <p class="subtitle">da Vinci Research Kit • {{ publications.length }} dataset-enabled publications • {{ datasetCatalog.length }} shared datasets •
+                <p class="subtitle">da Vinci Research Kit • {{ publications.length }} downstream publications • {{ datasetCatalog.length }} shared datasets and simulators •
                     Contribute
                     <a href="https://github.com/jhu-dvrk/community-publications" target="_blank" rel="noopener noreferrer">https://github.com/jhu-dvrk/community-publications</a>
                 </p>
@@ -131,8 +131,8 @@
                             <option value="thesis">Theses / Dissertations</option>
                         </select>
 
-                        <select id="dataset-select" name="selectedDataset" v-model="selectedDataset" class="filter-select" aria-label="Filter by dVRK dataset">
-                            <option value="">All Datasets</option>
+                        <select id="dataset-select" name="selectedDataset" v-model="selectedDataset" class="filter-select" aria-label="Filter by dataset or simulator">
+                            <option value="">All Datasets and Simulators</option>
                             <option v-for="ds in availableDatasets" :key="ds.id" :value="ds.id">
                                 {{ ds.name }} ({{ ds.count }})
                             </option>
@@ -164,7 +164,7 @@
 
                 <!-- Selected Dataset Origin Card -->
                 <div v-if="selectedDatasetInfo" class="active-filters-bar" style="margin-bottom: 1rem;">
-                    <span class="active-filters-label">Dataset Origin:</span>
+                    <span class="active-filters-label">Original Publication</span>
                     <span class="active-filter-chip chip-type" style="cursor: default;">
                         <span class="chip-value">{{ selectedDatasetInfo.name }}</span>
                     </span>

@@ -2,11 +2,11 @@
 
 Publications related to the [dVRK](https://github.com/jhu-dvrk/sawIntuitiveResearchKit/wiki).  Initial database created for article *Accelerating Surgical Robotics Research: Reviewing 10 Years of Research with the dVRK*  by *Claudia D'Ettorre, Andrea Mariani, Agostino Stilli, Ferdinando Rodriguez y Baena, Pietro Valdastri, Anton Deguet, Peter Kazanzides, Russell H. Taylor, Gregory S. Fischer, Simon P. DiMaio, Arianna Menciassi, Danail Stoyanov* ([arXiv](https://arxiv.org/abs/2104.09869)).
 
-We hope dVRK users will update this database when they publish new work.  To update the database, please fork this repository, edit the `publications.bib` file and issue a pull request (you can optionally run `python3 scripts/update_bib.py --check` locally to validate your BibTeX entry; see [scripts/README.md](scripts/README.md) for maintainer tools).
+We hope dVRK users will update this database when they publish new work. Fork the repository, add the entry to the appropriate bibliography, and open a pull request. Run `./.venv/bin/python scripts/update_bib.py --check` to validate your BibTeX entry. See [the maintainer tools](scripts/README.md) for setup and other checks.
 
 ## Inclusion Criteria
 
-A publication belongs in this database only if the work was **made possible by the existence of the dVRK** — i.e., it directly develops, uses, or evaluates **dVRK / dVRK-Si hardware**, **dVRK software or simulators** (such as `sawIntuitiveResearchKit`, AMBF, SurRoL, dVRL, or Orbit-Surgical), and/or **datasets acquired on the dVRK** (such as SurgRIPE, SurgPose, ROSMA, Open-H, CRCD, or LUMICS), or specifically reviews the dVRK ecosystem itself. Papers that merely mention or cite the dVRK in related work, use unrelated robotic platforms, or are general clinical/robotics reviews authored by researchers who have previously used the dVRK should not be included.
+A publication belongs in this database only if the work was **made possible by the existence of the dVRK**. Add work using dVRK or dVRK-Si hardware, the dVRK software stack, or simulators maintained as part of the dVRK project to `publications.bib`, along with qualifying resource creators and reviews centered on the dVRK. If the work's dVRK connection comes from a shared dataset or an independently maintained simulator such as SurRoL or CRESSim, add it to `dataset_publications.bib` and reference the resource's original publication in `datasets`. See [the inclusion guidelines](AGENTS.md) for the full criteria.
 
 There is also a web interface for the database: https://jhu-dvrk.github.io/community-publications/
 

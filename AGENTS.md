@@ -4,15 +4,15 @@
 
 Only add or retain a publication in the repository if the work was **made possible by the existence of the dVRK**, routed into two mutually exclusive bibliographies:
 
-### Tier 1: `publications.bib` (Core dVRK Research & Dataset Creators)
+### Tier 1: `publications.bib` (Core dVRK Research & Resource Creators)
 1. **dVRK / dVRK-Si Hardware**: Develops, modifies, integrates sensors/tools with, or experimentally evaluates on physical dVRK or dVRK-Si manipulators/consoles.
-2. **dVRK Software & Simulators**: Develops or evaluates algorithms using dVRK software stacks (`sawIntuitiveResearchKit`, cisst/SAW) or dVRK simulation environments (e.g., AMBF, SurRoL, dVRL, Orbit-Surgical, dVRK CoppeliaSim/Unity virtual platforms).
-3. **Dataset Creators (`dvrk_dataset`)**: Introduces/releases a public dVRK-acquired dataset. Set `dvrk_dataset = {<Readable Dataset Name>}` **if and only if** the entry documents the creation of a dataset.
-4. **Hybrid dVRK + Dataset Works**: Papers that use **both** physical dVRK/dVRK simulators and a shared dVRK dataset belong in `publications.bib` (without `dvrk_dataset`, unless creating a new dataset).
+2. **dVRK Software & Simulators**: Develops or evaluates algorithms directly using the dVRK software stack (`sawIntuitiveResearchKit`, cisst/SAW) or a simulator maintained as part of the dVRK project.
+3. **Resource Creators (`dvrk_dataset`)**: Introduces a public dVRK-acquired dataset or a public simulator whose original publication independently meets the core criteria. Set `dvrk_dataset = {<Readable Resource Name>}` on the qualifying creator entry. The original SurRoL and CRESSim papers qualify through their use of physical dVRK hardware and serve as the references for downstream uses.
+4. **Hybrid dVRK + Resource Works**: Papers that directly use dVRK hardware or software alongside a shared dataset or independently maintained simulator belong in `publications.bib`. Apply the creator tag only when the paper qualifies under criterion 3.
 5. **dVRK-Focused Reviews (`RE`)**: Reviews specifically centered on the dVRK platform, its dynamics/software, or the dVRK research community (e.g., D'Ettorre et al. 2021, Zhang et al. 2026).
 
-### Tier 2: `dataset_publications.bib` (Dataset-Only Downstream Research)
-- Papers that **only** train or benchmark on dVRK-acquired datasets (e.g., SurgRIPE, SurgPose, ROSMA, Open-H, CRCD, LUMICS, MV-dVRK) without using dVRK hardware, dVRK software, or dVRK simulators belong in `dataset_publications.bib`.
+### Tier 2: `dataset_publications.bib` (Downstream Research Using Datasets or Simulators)
+- Papers whose dVRK connection comes solely from using or extending shared resources belong in `dataset_publications.bib`. Shared resources include dVRK-acquired datasets and independently maintained simulators with a qualifying core creator entry. Use `xu2021surrol` for SurRoL and `Ou2024` for CRESSim.
 - **Distinct schema**: `dataset_publications.bib` uses `datasets = {<CreatorBibID1> and <CreatorBibID2>}` referencing entries with `dvrk_dataset` in `publications.bib`, plus `peer_reviewed` and `date_added` (it does **not** use `research_field`, `data_type`, `dvrk_site`, `dvrk_cites`, or `dvrk_dataset`).
 - **Mutual exclusivity**: No paper (citation key or DOI) may appear in both `publications.bib` and `dataset_publications.bib`.
 
