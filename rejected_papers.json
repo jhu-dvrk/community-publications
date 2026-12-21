@@ -266,5 +266,21 @@
   {
     "doi": "10.7759/cureus.114788",
     "title": "Urgent da Vinci-Assisted Laparoscopic Repair of an Incarcerated Adult Bochdalek Hernia Presenting With Large-Bowel Obstruction: A Case Report and Literature Review"
+  },
+  {
+    "doi": "10.48550/arxiv.2612.20467",
+    "title": "Actively Detachable Surgical Tool Modules for the Surgenoid: Toward Skin-Surgery Tasks with General-Purpose Robots"
+  },
+  {
+    "doi": "10.48550/arxiv.2612.11964",
+    "title": "PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models"
+  },
+  {
+    "doi": "10.48550/arxiv.2612.25719",
+    "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization"
+  },
+  {
+    "doi": "10.48550/arxiv.2612.08226",
+    "title": "SlipWM: A Transmission-Aware World Model for Robotic Colonoscopy"
   }
 ]

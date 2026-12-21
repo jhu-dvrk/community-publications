@@ -11,7 +11,7 @@
   data_type = {RI and KD and ED},
   peer_reviewed = {no},
   dvrk_site = {BGUN and SU},
-  dvrk_cites = {Caccianiga2021 and Coad2017a and Kazanzides2014 and Vuong2025EffectsOW and oquendo2024haptic},
+  dvrk_cites = {Caccianiga2021 and Coad2017a and Gale2026wrist and Kazanzides2014 and Vuong2025EffectsOW and oquendo2024haptic},
   date_added = {2026-11-02},
   abstract = {In a da Vinci Research Kit cylinder-transfer study, 27 novices and nine experts wore motion trackers while teleoperating the robot. Experts used faster shoulder movements, a smaller wrist range of motion, and more tightly coordinated instrument jaw movements. Novices completed the task faster with practice, while their movement strategies remained distinct from those of the experts.},
 }
@@ -1477,6 +1477,23 @@
   abstract = {Surgical teleoperation deprives surgeons of touch, forcing visual inference of tissue forces; the commercial platforms now restoring force feedback remain closed, preventing open research on haptic shared control. This paper provides a system contribution: it presents an open-source, ROS 2-native framework that integrates the compact, three-degree-of-freedom (3-DOF) Haply Inverse3 haptic device with the da Vinci Research Kit (dVRK). The framework includes a novel mapping strategy that combines 3-DOF translational device input with separately tracked VerseGrip orientation into 6-DOF patient-side manipulator commands. Two virtual-fixture-inspired guidance modes serve as reference implementations to evaluate the framework in a within-subjects user study on a teleoperated hot-wire benchmark task in simulation, and the architecture is further demonstrated on physical dVRK hardware. Relative to unassisted manual control, linear guidance significantly reduced both the number of wire contacts and the task completion time, whereas the progressive-stiffness guidance produced consistent but statistically non-significant trends in the same direction. Subjective ratings of workload, agency, and satisfaction showed favorable descriptive trends for the guidance modes. The results demonstrate the feasibility of haptic shared control with a compact device coupled to the dVRK and provide an openly available, reproducible platform for future research. They further suggest that simpler linear feedback may be more robust for inexperienced operators than more complex profiles.},
 }
 
+@misc{Zhou2026suction,
+  author = {Zhou, Chang and Huang, Zhefeng and Hajiha, Mohammad and Browne, Brendan M. and Chen, Yue},
+  title = {Autonomous Blood Suction in Robot-Assisted Minimally Invasive Surgery via a Continuum Robot},
+  year = {2026},
+  doi = {10.48550/ARXIV.2612.18894},
+  url = {https://arxiv.org/abs/2612.18894},
+  arxiv = {https://arxiv.org/abs/2612.18894},
+  howpublished = {arXiv preprint arXiv:2612.18894},
+  research_field = {AU and HW and IM},
+  data_type = {ED and KD and RI},
+  peer_reviewed = {no},
+  dvrk_site = {GT},
+  dvrk_cites = {Barragan2021SACHETSSC and Barragan2022Neurotechnological and Huang2021b and Ou_2025 and Richter2020},
+  date_added = {2026-12-20},
+  abstract = {Effective suction during robot-assisted minimally invasive surgery (RAMIS) requires frequent manual positioning of the suction tube near the operative site, a process that relies heavily on bedside assistance and repeated coordination that can interrupt the workflow. This paper presents a continuum suction robot (CSR) that autonomously follows a surgeon-controlled instrument to provide suction near the operative sites. A vision-based framework combines a lightweight tip estimation network (TEN) with stereo disparity to estimate the CSR tip position in 3D. An online Jacobian estimation method is used for closed-loop control, with a piecewise constant curvature (PCC) model incorporated as a physical prior. The CSR prototype is integrated with the da Vinci Research Kit (dVRK) to establish feasibility. Experiments evaluated 3D tip estimation, target reaching, path following, and autonomous suction. The 3D tip estimation achieved a mean error of 1.22 mm at approximately 19 Hz. Target reaching achieved a 100% success rate with a reaching error of 1.20 mm, while path following achieved a mean error as low as 1.40 mm. A bleeding-mimicking phantom was developed with fluid emerging from within the phantom at predefined sites. Autonomous suction achieved fluid removal ratios of 93.5% and 92.7% for static and dynamic tool following, respectively, with average target-reaching times within 10 s. These results demonstrate the potential of the CSR to enable autonomous suction assistance in RAMIS, advancing toward reduced bedside workload and greater autonomy in robotic surgery.},
+}
+
 @article{Zhou2026towards,
   author = {Haoying Zhou and Hao Yang and Brendan Burkhart and Anton Deguet and Zhonghao Zhang and Loris Fichera and Gregory S. Fischer and Jie Ying Wu and Peter Kazanzides},
   title = {Dynamic Model Identification and Gravity Compensation for the dVRK-Si Patient Side Manipulator},
@@ -1495,6 +1512,23 @@
   dvrk_site = {JHU and VU and WPI},
   date_added = {2026-08-17},
   abstract = {The da Vinci Research Kit (dVRK) is widely used for research in robot-assisted surgery, but most modeling and control methods target the first-generation dVRK Classic. The recently introduced dVRK-Si, built from da Vinci Si hardware, features a redesigned Patient Side Manipulator (PSM) with substantially larger gravity loading, which can degrade control if unmodeled. This paper presents the first complete kinematic and dynamic modeling framework for the dVRK-Si PSM. We derive a modified DH kinematic model that captures the closed-chain parallelogram mechanism, formulate dynamics via the Euler-Lagrange method, and express inverse dynamics in a linear-in-parameters regressor form. Dynamic parameters are identified from data collected on a periodic excitation trajectory optimized for numerical conditioning and estimated by convex optimization with physical feasibility constraints. Using the identified model, we implement real-time gravity compensation and computed-torque feedforward in the dVRK control stack. Experiments on a physical dVRK-Si show that the gravity compensation reduces steady-state joint errors by 68-84% and decreases end-effector tip drift during static holds from 4.2 mm to 0.7 mm. Computed-torque feedforward further improves transient and position tracking accuracy. For sinusoidal trajectory tracking, computed-torque feedforward reduces position errors by 35% versus gravity-only feedforward and by 40% versus PID-only. The proposed pipeline supports reliable control, high-fidelity simulation, and learning-based automation on the dVRK-Si.},
+}
+
+@misc{Gale2026wrist,
+  author = {Gale, Mary Kate and Shobayashi, Shujiro and Satpathy, Sangeet and Davidor, Nitsan and Nisky, Ilana and Okamura, Allison M.},
+  title = {Fine Wrist Control as a Marker of Surgical Teleoperation Expertise},
+  year = {2026},
+  doi = {10.48550/ARXIV.2609.27160},
+  url = {https://arxiv.org/abs/2609.27160},
+  arxiv = {https://arxiv.org/abs/2609.27160},
+  howpublished = {arXiv preprint arXiv:2609.27160},
+  research_field = {TR},
+  data_type = {ED and KD and RI},
+  peer_reviewed = {no},
+  dvrk_site = {BGUN and SU},
+  dvrk_cites = {Kazanzides2014},
+  date_added = {2026-12-20},
+  abstract = {Unlike most intensely physical pursuits, surgical robotic teleoperation training focuses primarily on task outcomes rather than surgeon body posture or biomechanics during task completion. Toward the question of the role of biomechanics in surgical expertise, we sought to characterize the articular motion of expert teleoperators as compared to novice users. Twenty-seven novices and nine experts completed a non-medical cylinder-on-peg transfer task while their upper limb biomechanics were recorded via motion trackers. During more difficult motions, experts stabilized their wrist motion more than novices, while maintaining adequate range of motion in their shoulder and elbow and completing the task significantly faster than novices. This marker of expertise suggests the importance of attention to user biomechanics during teleoperation of surgical robots.},
 }
 
 @article{Liang2026Vivoa,
@@ -1625,6 +1659,21 @@
   abstract = {Learning-based surgical manipulation often relies on accurate pose estimation and large annotated datasets, both of which are hard to obtain in dynamic surgical environments. We propose an end-to-end framework for learning mask-conditioned surgical grasping policies from teleoperated demonstrations. An online SAM+XMem pipeline generates target masks with minimal user input, while synchronized RGB images, masks, robot states, and actions are collected to train an Action Chunking Transformer (ACT) policy. Using RGB images and masks as dual visual streams helps the policy separate appearance from task-relevant spatial cues, improving robustness to occlusion. We evaluate the effectiveness of our method in grasp-centric surgical scenarios, specifically focusing on the Needle Pick task in both the SurRoL simulator and real-world settings. Results show that mask-conditioned input consistently improves task success, highlighting the value of explicit spatial guidance for reliable policy learning in visually challenging surgical scenes.},
 }
 
+@mastersthesis{Lee2026sensor,
+  author = {Lee, Connor Derrick Cheuk-Lun},
+  title = {Sensor Fusion and Machine Learning Techniques for Improving Robotically-Assisted Fetoscopic Open Spina Bifida Repair},
+  school = {University of Toronto},
+  year = {2026},
+  url = {https://hdl.handle.net/1807/155568},
+  openaccesspdf = {https://utoronto.scholaris.ca/bitstreams/ad333118-f34c-4266-b387-135c5d322a95/download},
+  research_field = {HW and IM and TR},
+  data_type = {ED and KD and RI},
+  peer_reviewed = {thesis},
+  dvrk_site = {UTOR},
+  date_added = {2026-12-20},
+  abstract = {Robotically-assisted fetoscopic open spina bifida repair requires instruments that enable distal dexterity with a sufficiently small diameter for minimally invasive uterine access. Millimeter-scale continuum instruments provide this dexterity but introduce transmission effects, hysteresis, and configuration-dependent deformation that are not represented completely by classical rigid-body modelling. This thesis investigates whether analytical modelling, machine learning, wrist-mounted visual sensing, and recursive state estimation can be combined to reduce error from unmodelled effects in robotic manipulator mounted continuum-tool orientation estimation without requiring external online tracking. A standardized experimental framework was developed to temporally synchronize and spatially register independently recorded daVinci Research Kit and electromagnetic tracker measurements. Speed-based temporal alignment synchronizes the measurements independently of the unknown rotation between reference frames while arclength-weighted registration reduces sensitivity to stationary periods and non-uniform trajectory sampling. Registered measurements were used to compare feedforward neural networks designed to approximate the orientation of the robotic end effector given joint positions and velocities. Learning the full end-to-end encoder-orientation relationship is compared to learning the kinematic residual between analytical forward-kinematics orientation and the recorded reference signal. The residual formulation outperforms absolute learning across five evaluated rotation representations, supporting the use of analytical geometry as an informed prior. Miniature cameras were subsequently mounted to the tool wrist and evaluated as motion sensors. Feature-based monocular visual odometry accumulated substantial drift, while a learned monocular method exhibited rotation–translation cross-talk in its velocity output. Fine-tuning with the surgical scene and miniature camera footage reduced linear-velocity error within the evaluated motion condition but did not generalize reliably. Finally, a multiplicative error-state Kalman filter combined the learning-adjusted kinematic orientation with encoder-derived and camera-derived angular rates. During teleoperated motion, the complete estimator reduced the mean recording-level, offset-removed geodesic RMS orientation error from 12.83 ± 3.80 degrees to 9.08 ± 3.00 degrees. During hand-guided motion, where the analytical orientation was already comparatively accurate, no statistically significant difference was detected. The resulting framework demonstrates that analytical modelling, residual-based machine learning, tip frame sensing, and uncertainty-aware filtering can be integrated in an effective, interpretable manner through sensor fusion at a scale relevant to fetoscopic instrumentation for robotically assisted fetoscopic open spina bifida repair.},
+}
+
 @inproceedings{Banks2025setup-invariant,
   author = {Alexandre Banks and Richard Cook and Septimiu E. Salcudean},
   title = {Setup-Invariant Augmented Reality for Teaching by Demonstration with Surgical Robots},
@@ -1687,6 +1736,21 @@
   dvrk_cites = {Dharmarajan2022AutomatingVS and Ding2022 and Fu2024MultiobjectiveCL and Hwang2022Automating and Kazanzides2014 and Moghani2024Sufia and Oguine2024From and Wilcox2021LearningTL},
   date_added = {2026-06-13},
   abstract = {Large language model-based (LLM) agents are emerging as a powerful enabler of robust embodied intelligence due to their capability of planning complex action sequences. Sound planning ability is necessary for robust automation in many task domains, but especially in surgical automation. These agents rely on a highly detailed natural language representation of the scene. Thus, to leverage the emergent capabilities of LLM agents for surgical task planning, developing similarly powerful and robust perception algorithms is necessary to derive a detailed scene representation of the environment from visual input. Previous research has focused primarily on enabling LLM-based task planning while adopting simple yet severely limited perception solutions to meet the needs for bench-top experiments, but lacks the critical flexibility to scale to less constrained settings. In this work, we propose an alternate perception approach -- a digital twin (DT)-based machine perception approach that capitalizes on the convincing performance and out-of-the-box generalization of recent vision foundation models. Integrating our DT representation and LLM agent for planning with the dVRK platform, we develop an embodied intelligence system and evaluate its robustness in performing peg transfer and gauze retrieval tasks. Our approach shows strong task performance and generalizability to varied environmental settings. Despite a convincing performance, this work is merely a first step towards the integration of DT representations. Future studies are necessary for the realization of a comprehensive DT framework to improve the interpretability and generalizability of embodied intelligence in surgery.},
+}
+
+@phdthesis{Haiderbhai2026vision,
+  author = {Haiderbhai, Mustafa},
+  title = {Vision-Based Reinforcement Learning for Object Manipulation and Cutting with Surgical Robot Instruments from Simulation},
+  school = {University of Toronto},
+  year = {2026},
+  url = {https://hdl.handle.net/1807/155904},
+  openaccesspdf = {https://utoronto.scholaris.ca/bitstreams/7f4b158e-3246-46e9-92d7-e2213bed4dfb/download},
+  research_field = {AU and IM and SS},
+  data_type = {ED and KD and RI and SD},
+  peer_reviewed = {thesis},
+  dvrk_site = {UTOR},
+  date_added = {2026-12-20},
+  abstract = {Autonomous surgical robotics demands policies that can perceive, plan, and act in complex, dynamic environments, yet collecting sufficient real-world training data is costly, slow, and potentially unsafe. Simulations are a powerful tool for training or evaluating policies in a safe and cost-effective manner. However, current simulation environments are limited in their ability to capture the complexity of surgical tasks, and policies trained within them often fail to transfer to real robots. This thesis investigates the development of simulation environments and sim-to-real pipelines that close this gap for surgical robotics. We establish a progression of simulation environments and a sim-to-real pipeline spanning three task categories: rigid-body manipulation, deformable interaction, and cutting. These tasks are chosen to represent the complexity of surgical environments and to tackle specific sim-to-real challenges. They are brought together in MedMuse, an open-source simulation platform that provides baseline environments across all three categories, each with complete training workflows and a modular pipeline for deploying policies to a real robot. Finally, we tackle the challenge of training throughput by developing a high-throughput batch renderer and building GPU-accelerated surgical environments with parallelized physics and rendering. This renderer prioritizes task-relevant visual cues and domain randomization rather than photorealism, showing that lower-fidelity rendering can still be sufficient for vision-based sim-to-real transfer when the important geometry, colors, and camera variations are represented. Together, these contributions form a strong foundation that can be expanded to more complex surgical tasks and provide an open and reproducible pipeline for training autonomous policies in simulation and deploying them to real robots.},
 }
 
 @article{Spagnulo_2025,
@@ -2521,6 +2585,24 @@
   abstract = {Previous work has shown that adding haptic feedback to the hands can improve awareness of tool-tissue interactions and enhance performance of teleoperated tasks in robot-assisted minimally invasive surgery. However, hand-based haptic feedback occludes direct interaction with the manipulanda of surgeon consoles. We propose relocating haptic feedback to the wrist using a wearable haptic device. It is unknown if such feedback will be effective, given that it is not co-located with the finger movements used for manipulation. To test if relocated haptic feedback improves force application during teleoperated tasks using the da Vinci Research Kit (dVRK) surgical robot, participants learned to palpate a phantom tissue to desired forces. A soft pneumatic wrist-worn haptic device with an anchoring system renders tool-tissue interaction forces to the wrist of the user. Participants demonstrated statistically significant lower force error and performed the palpation task with longer movement times when provided wrist-worn haptic feedback.},
 }
 
+@phdthesis{Ou2025enhancing,
+  author = {Ou, Yafei},
+  title = {Enhancing Surgical Task Autonomy Through Simulations and Robot Learning},
+  school = {University of Alberta},
+  year = {2025},
+  publisher = {University of Alberta Library},
+  doi = {10.7939/83192},
+  url = {https://doi.org/10.7939/83192},
+  openaccesspdf = {https://ualberta.scholaris.ca/bitstreams/03a3f850-3ce4-4f0c-be47-7da551773560/download},
+  research_field = {AU and IM and SS},
+  data_type = {ED and KD and RI and SD},
+  peer_reviewed = {thesis},
+  dvrk_site = {UA},
+  dvrk_cites = {Alambeigi2018b and Alambeigi2018e and Alambeigi2018f and Chiu2021Bimanual and DEttorre2022Learning and Enayati2018b and Fontanelli2018f and Ginesi2019 and Ginesi2020 and Haiderbhai2025Sim2RealRC and Huang2021b and Huang2023DemonstrationGuidedRL and Hwang2022Automating and Kazanzides2014 and Li2020a and Lin2023Semanticsuper and Liu2021Realtosim and Lu2021Super and Lu2022TowardIA and McKinley2015b and McKinley2016b and Munawar2019 and Munawar2022Open and Pore2021Learning and Richter2019a and Richter2020 and Schmidgall2024Surgical and Shin2019b and Tagliabue2020 and Thananjeyan2017b and Varier2020 and Varier2022AMBFRLAR and Wilcox2021LearningTL and Zhang2022HumanRobotSC and Zhang2023AST and Zhong2019 and meli2021autonomous and xu2021surrol and yu2024orbit},
+  date_added = {2026-12-20},
+  abstract = {Robot-assisted surgery (RAS) has become increasingly popular in the operating room during the past few decades, providing better accuracy and enhanced vision systems for surgeons. By incorporating robot control technologies, existing surgical robots such as the da Vinci Surgical System can provide assistance like tremor reduction to the operator. However, the current level of assistance that surgical robots provide is relatively low. A large number of recent studies in surgical robotics aim at increasing this level of assistance to relieve surgeons' workload and enhance surgical performance, similar to how autonomous vehicles assist drivers. Achieving surgical autonomy, however, poses unique challenges due to the complexity of surgical scenes with various types of objects and operations. Traditional approaches that rely on computational motion planners and hand-crafted feature extractors may work under a certain environmental setup for a specific task, but designing such systems for a diverse range of surgical operations to achieve autonomy requires human understanding of all operations and is generally impractical. Recent advances in robotics research show promising results in applying robot learning approaches to surgical autonomy with much less hand-crafting and human knowledge. However, surgical robot learning presents unique challenges, including the lack of real-world data and the difficulty of real-world trial-and-error learning. Therefore, the first part of the thesis explores the applications of reinforcement learning (RL) algorithms for surgical autonomy by training agents in simulators and then transferring them to the real world. We consider two surgical tasks: soft tissue manipulation and blood suction. A finite-element method (FEM)-based simulator is used for deformable tissue, and a position-based fluids (PBF) simulator is used for blood flow and suction. These studies represent exploratory steps toward using RL for developing autonomous surgical agents entirely in simulators. While the results are promising, there are still several challenges and limitations to address. Notably, the simulation environments may not fully capture the complexities of real-world surgical scenarios, and further work is needed to improve the realism of the simulations. A large gap between simulation and reality may cause performance degradation when transferring the learned policies to the real world in more complex surgical settings. This sim-to-real gap may require additional fine-tuning in the real world–-a process that is often unsafe and costly due to the use of phantoms or cadavers. To address this, the second part of the thesis explores enabling the surgical robot to learn through trial-and-error directly in the real world. To reduce failure and training time, human supervision and intervention during training can be utilized. We utilize a robot learning method that combines regular RL with imitation learning (IL) to allow real-time human intervention and learning from demonstration during RL. Endoscopic camera control is automated as a validation, with real-world learning conducted after simulation-based pre-training. This approach is further extended to goal-conditioned tasks by utilizing goal-conditioned imitation learning, and is evaluated on the task of needle steering and insertion. While this helps mitigate the sim-to-real gap, another important aspect of this challenge is to further reduce the physical and visual gaps between the simulation and the real world with more advanced simulation technologies. The last part of the thesis presents the development of both physically and visually realistic simulators to facilitate surgical robot learning with raw RGB or ultrasound images as inputs. We present CRESSim, a simulation platform capable of simulating diverse types of objects in surgical scenes, including soft tissue, rigid tools, and fluids. Based on CRESSim, an autonomous surgical irrigation and suction system is developed, where the robot learns to control the suction-irrigation tool using RGB images as inputs. To further enhance the realism, we develop two GPU-accelerated simulation libraries to achieve soft tissue simulation with cutting, suturing, and ultrasound simulation under tissue deformation. Overall, this thesis contributes to the advancement of surgical autonomy using robot learning approaches from high-fidelity surgical simulators, and has a broad potential for enhancing surgical robots' efficiency and improving surgical outcomes. The robot learning algorithms and the surgical simulation platform (CRESSim) developed in this thesis can be potentially applied to actual clinical scenarios. The simulation platform can also be used by other surgical robotics researchers for testing, benchmarking, and training their own agents for surgical robots.},
+}
+
 @article{Abdelaal2025ForceAwareAR,
   author = {A. Abdelaal and Jiaying Fang and Tim N. Reinhart and Jacob A. Mejia and Tony Z. Zhao and Jeannette Bohg and Allison M. Okamura},
   title = {Force-Aware Autonomous Robotic Surgery},
@@ -2808,6 +2890,21 @@
   dvrk_cites = {Rivas-Blanco2021a and Wu2025ICRA},
   date_added = {2026-02-14},
   abstract = {Robotic suturing is a prototypical long-horizon dexterous manipulation task, requiring coordinated needle grasping, precise tissue penetration, and secure knot tying. Despite numerous efforts toward end-to-end autonomy, a fully autonomous suturing pipeline has yet to be demonstrated on physical hardware. We introduce SutureBot: an autonomous suturing benchmark on the da Vinci Research Kit (dVRK), spanning needle pickup, tissue insertion, and knot tying. To ensure repeatability, we release a high-fidelity dataset comprising 1,890 suturing demonstrations. Furthermore, we propose a goal-conditioned framework that explicitly optimizes insertion-point precision, improving targeting accuracy by 59\%-74\% over a task-only baseline. To establish this task as a benchmark for dexterous imitation learning, we evaluate state-of-the-art vision-language-action (VLA) models, including $\pi_0$, GR00T N1, OpenVLA-OFT, and multitask ACT, each augmented with a high-level task-prediction policy. Autonomous suturing is a key milestone toward achieving robotic autonomy in surgery. These contributions support reproducible evaluation and development of precision-focused, long-horizon dexterous manipulation policies necessary for end-to-end suturing. Dataset is available at: https://huggingface.co/datasets/jchen396/suturebot},
+}
+
+@inproceedings{Roberti2025cognitive,
+  author = {Roberti, Andrea and Meli, Daniele and Bombieri, Marco and Muradore, Riccardo},
+  title = {Towards Cognitive Autonomous Anatomy Tracking in Robotic Surgery},
+  booktitle = {Proceedings of the Joint Workshop on New Technologies for Computer/Robot Assisted Surgery (CRAS)},
+  year = {2025},
+  url = {https://hdl.handle.net/11562/1204247},
+  openaccesspdf = {https://iris.univr.it/bitstream/11562/1204247/1/_CRAS_2025__autonomous_focus_endoscope.pdf},
+  research_field = {AU and IM},
+  data_type = {ED and KD and RI},
+  peer_reviewed = {yes},
+  dvrk_site = {UV},
+  date_added = {2026-12-20},
+  abstract = {Autonomous robotic surgery can benefit from advances in artificial intelligence to improve the outcome of surgical procedures, enhance situation awareness, and optimize the user experience of surgeons. In this paper, we focus on the important problem of autonomous context tracking in robotic surgery, aiming at tracking the relevant items in the surgical scene with the endoscopic camera arm (ECM) of the da Vinci Research Kit (dVRK) robot. We propose SemTrack, a novel method to track both instruments and anatomical parts of interest, and overcome the lack of interpretability and trustworthiness of recent deep learning solutions. We leverage natural language processing to extract a symbolic task formalization from surgical notes and texts. We then use this interpretable formalization to track the flow of the phases in the operation, including both inter-phase transitions and intra-phase target anatomies and instruments. In the context of the tumor removal of phantom- based lateral partial nephrectomy, we validate the feasibility and accuracy of our methodology at tracking relevant scene items for enhanced situation awareness. Moreover, our approach has better performance also in terms of task duration, even with moving targets, than static and teleoperated ECM.},
 }
 
 @inproceedings{Ding2025Robusta,
