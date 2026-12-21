@@ -134,13 +134,6 @@
                     <div class="chart-container">
                         <div class="chart-header-row">
                             <h2>Publications Per Year</h2>
-                            <chart-replay-controls
-                                :playing-year="chartReplay.perYear"
-                                :paused-year="chartPausedYear.perYear"
-                                :can-prev="canStepChart('perYear', -1)"
-                                :can-next="canStepChart('perYear', 1)"
-                                @toggle="toggleChartReplay('perYear')"
-                                @step="stepChartReplay('perYear', $event)"></chart-replay-controls>
                         </div>
                         <canvas id="publicationsPerYearChart"></canvas>
                     </div>
@@ -149,13 +142,6 @@
                     <div class="chart-container">
                         <div class="chart-header-row">
                             <h2>Cumulative Publications Over Time</h2>
-                            <chart-replay-controls
-                                :playing-year="chartReplay.cumulative"
-                                :paused-year="chartPausedYear.cumulative"
-                                :can-prev="canStepChart('cumulative', -1)"
-                                :can-next="canStepChart('cumulative', 1)"
-                                @toggle="toggleChartReplay('cumulative')"
-                                @step="stepChartReplay('cumulative', $event)"></chart-replay-controls>
                         </div>
                         <canvas id="cumulativeChart"></canvas>
                     </div>

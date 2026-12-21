@@ -9,15 +9,11 @@ const analyticsApp = createApp({
             sitesChartMode: 'cumulative', // 'cumulative' or 'perYear'
             sitesSelectedYear: null,
             chartReplay: {
-                perYear: null,
-                cumulative: null,
                 fields: null,
                 dataTypes: null,
                 sites: null
             },
             chartPausedYear: {
-                perYear: null,
-                cumulative: null,
                 fields: null,
                 dataTypes: null,
                 sites: null
@@ -128,16 +124,17 @@ const analyticsApp = createApp({
             this.createResearchFieldsChart();
             this.createDataTypesChart();
             this.createSitesChart();
-            ['perYear', 'cumulative', 'fields', 'dataTypes', 'sites'].forEach(key => {
+            ['fields', 'dataTypes', 'sites'].forEach(key => {
                 this.toggleChartReplay(key);
             });
         },
         refreshTopFourCharts() {
             const topKeys = ['perYear', 'cumulative', 'fields', 'dataTypes'];
+            const replayTopKeys = ['fields', 'dataTypes'];
             topKeys.forEach(key => {
                 this.clearChartTimer(key);
-                this.chartReplay[key] = null;
-                this.chartPausedYear[key] = null;
+                if (key in this.chartReplay) this.chartReplay[key] = null;
+                if (key in this.chartPausedYear) this.chartPausedYear[key] = null;
                 if (this.charts[key]) {
                     this.charts[key].destroy();
                     delete this.charts[key];
@@ -147,7 +144,7 @@ const analyticsApp = createApp({
             this.createCumulativeChart();
             this.createResearchFieldsChart();
             this.createDataTypesChart();
-            topKeys.forEach(key => {
+            replayTopKeys.forEach(key => {
                 this.toggleChartReplay(key);
             });
         },
@@ -160,13 +157,6 @@ const analyticsApp = createApp({
 
             const years = this.allYearLabels.length > 0 ? [...this.allYearLabels] : Object.keys(yearCounts).sort();
             const counts = years.map(year => yearCounts[year] || 0);
-
-            this.chartMeta.perYear = markRaw({
-                years: years.map(y => parseInt(y, 10)),
-                emptyData: years.map(() => 0),
-                dataAtYear: (y) => years.map((yr, idx) => (parseInt(yr, 10) <= y ? counts[idx] : 0)),
-                fullData: [...counts]
-            });
 
             const ctx = document.getElementById('publicationsPerYearChart');
             if (!ctx) return;
@@ -230,13 +220,6 @@ const analyticsApp = createApp({
             years.forEach(year => {
                 total += (yearCounts[year] || 0);
                 cumulativeCounts.push(total);
-            });
-
-            this.chartMeta.cumulative = markRaw({
-                years: years.map(y => parseInt(y, 10)),
-                emptyData: years.map(() => null),
-                dataAtYear: (y) => years.map((yr, idx) => (parseInt(yr, 10) <= y ? cumulativeCounts[idx] : null)),
-                fullData: [...cumulativeCounts]
             });
 
             const ctx = document.getElementById('cumulativeChart');
@@ -644,6 +627,7 @@ const analyticsApp = createApp({
             if (window.Chart) {
                 Chart.defaults.color = isDark ? '#94a3b8' : '#64748b';
                 Chart.defaults.borderColor = isDark ? 'rgba(255, 255, 255, 0.1)' : 'rgba(0, 0, 0, 0.08)';
+                Chart.defaults.animation.duration = 190;
             }
             Object.values(this.charts).forEach(chart => {
                 if (chart && chart.config && chart.config.options) {
@@ -828,7 +812,7 @@ const analyticsApp = createApp({
                 } else {
                     this.stopChartReplay(key, false);
                 }
-            }, 380);
+            }, 190);
         },
         stopChartReplay(key, restoreFull) {
             this.clearChartTimer(key);
