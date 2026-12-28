@@ -269,6 +269,22 @@
   abstract = {A monocular image pipeline combines scale-aware depth estimation, geometric modeling, and long-term tracking to measure distances between the endoscope, instruments, and tissue. The evaluation includes clinical prostatectomy video and quantitative 3D pose experiments on clips from five SurRoL simulation tasks.},
 }
 
+@inproceedings{Azad2026surgidiff,
+  author = {Azad, Bita and Zargarzadeh, Sadra and Rudzicz, Frank},
+  title = {{SurgiDiff}: A Context-Aware Diffusion Recommender for Safe Surgical Autonomy},
+  booktitle = {2026 International Symposium on Medical Robotics (ISMR)},
+  year = {2026},
+  pages = {143--149},
+  month = {apr},
+  publisher = {IEEE},
+  doi = {10.1109/ismr69606.2026.11536208},
+  url = {https://doi.org/10.1109/ismr69606.2026.11536208},
+  peer_reviewed = {yes},
+  datasets = {xu2021surrol},
+  date_added = {2026-12-27},
+  abstract = {We introduce SurgiDiff, a hierarchical recommender framework designed to assist surgeons by combining diffusion-based motion generation with large language model (LLM) reasoning. An ensemble of diffusion models generates diverse, uncertainty-aware trajectories, while the LLM evaluates their motion quality and task success to recommend the safest and most effective option for execution. Tested across tasks such as needle reach, needle pick, gauze retrieve, and peg transfer, SurgiDiff produces smooth, stable, and realistic trajectories that outperform state-of-the-art baselines, offering interpretable, safety-aligned guidance to support surgical decision-making.},
+}
+
 @article{Chen2026multimodal,
   author = {Chen, Ke and Zhang, Yiming and Weng, Ying and Wang, Boding and Liu, Zhe},
   title = {Multimodal learning for automated robotic surgical skill assessment: integrating video and kinematic data with ensemble model},
@@ -327,6 +343,20 @@
   datasets = {Wu2025ICRA},
   date_added = {2026-11-22},
   abstract = {In Robot-Assisted Minimally Invasive Surgery (RMIS), accurate tool localization is crucial to ensure patient safety and successful task execution. However, this remains challenging for cable-driven robots, such as the da Vinci robot, because erroneous encoder readings lead to pose estimation errors. In this study, we propose a calibration framework to produce accurate tool localization results through computing the hand-eye transformation matrix on-the-fly. The framework consists of two interrelated algorithms: the feature association block and the hand-eye calibration block, which provide robust correspondences for key points detected on monocular images without pre-training, and offer the versatility to accommodate various surgical scenarios by adopting an array of filter approaches, respectively. To validate its efficacy, we test the framework extensively on publicly available video datasets that feature multiple surgical instruments conducting tasks in both in vitro and ex vivo scenarios, under varying illumination conditions and with different levels of key point measurement accuracy. The results show a significant reduction in tool localization errors under the proposed calibration framework, with accuracies comparable to other state-of-the-art methods while being more time-efficient.},
+}
+
+@misc{Han2026should,
+  author = {Han, John J. and Schmidt, Adam T. and Jamal, Muhammad Abdullah and Nwoye, Chinedu Innocent and Rau, Anita and Wu, Jie Ying and Mohareri, Omid},
+  title = {Should You Train Your Surgical {VFM}? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining},
+  year = {2026},
+  doi = {10.48550/ARXIV.2612.40294},
+  url = {https://arxiv.org/abs/2612.40294},
+  arxiv = {https://arxiv.org/abs/2612.40294},
+  howpublished = {arXiv preprint arXiv:2612.40294},
+  peer_reviewed = {no},
+  datasets = {Wu2025ICRA},
+  date_added = {2026-12-27},
+  abstract = {Practitioners applying vision foundation models (VFMs) to surgical tasks face a growing set of design choices they rarely have the compute to validate: which pretraining recipe to use, whether to freeze the backbone or finetune end-to-end, and whether to train from scratch or adapt an off-the-shelf checkpoint. We present a controlled evaluation of eight vision foundation model backbones, both publicly available and pretrained by us on surgical data, across six benchmarks spanning detection, pose estimation, and segmentation, under both frozen-backbone and end-to-end finetuning regimes. Rather than crowning a single best backbone, we ask how a backbone should be used, and we find that how good a backbone's frozen features already are for the task is a useful guide to how aggressively it should be adapted. On both segmentation benchmarks, the backbones with the strongest linear-probe scores are those for which freezing wins. Given an adequate decoder, freezing beats our finetuning recipe by 3.4 to 13.4 mIoU for the four strongest backbones, a result that standard linear-probe evaluations miss because they conflate decoder capacity with backbone adaptation. In-domain pretraining helps largely in the frozen regime, where it is worth roughly 4x the downstream labels for our matched MAE pair. We further show that continued pretraining on a 100k-image in-domain subset recovers most of the benefit of pretraining a surgical VFM from scratch, but only on the target surgery those images resemble. Code and models will be made available.},
 }
 
 @misc{Yang2026instrumentsplatting,

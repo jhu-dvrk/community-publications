@@ -789,6 +789,25 @@
   abstract = {Learning-based surgical robot autonomy requires large-scale demonstrations with synchronized videos and robot actions, but such data are exceedingly rare in clinical or realistic tissue settings because robot kinematics are typically inaccessible outside controlled research systems. In contrast, phantom data collected on research platforms provide accurate action labels but lack the visual diversity of real tissue. We propose SurgVIL, a framework for scaling surgical robot imitation learning using open-source surgical videos. SurgVIL combines kinematically labeled phantom robot demonstrations with surgical videos from open-source datasets and online sources for policy learning. Since these videos lack robot motion labels, we estimate approximate kinematics as weak supervision. We evaluate SurgVIL on two da Vinci robot tasks: needle pick-up and cholecystectomy cutting. Across ACT, $\pi_0$, and GR00T-H backbones, adding surgical videos substantially improves generalization to real-tissue and out-of-distribution settings, suggesting a scalable path from phantom training toward generalizable surgical robot policies.},
 }
 
+@inproceedings{Song2026consolefree,
+  author = {Song, Michelle and Heo, Yub and Greene, Nicholas and Chen, Joseph and Munawar, Adnan and Kazanzides, Peter},
+  title = {Console-Free Teleoperation: A Lightweight Virtual Reality Interface for the {dVRK}},
+  booktitle = {2026 48th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
+  year = {2026},
+  pages = {6335--6341},
+  month = {jul},
+  publisher = {IEEE},
+  doi = {10.1109/embc60369.2026.11836491},
+  url = {https://doi.org/10.1109/embc60369.2026.11836491},
+  research_field = {HW and TR},
+  data_type = {ED and KD and RI},
+  peer_reviewed = {yes},
+  dvrk_site = {JHU},
+  dvrk_cites = {Ai2024 and Borgioli2024SensoryGS and ChenISMR2023 and Chu2023BootstrappingRS and Dardona2019 and Fu2021 and Kazanzides2014 and Liu2025Dart and Magnani2026ConsoleFree},
+  date_added = {2026-12-27},
+  abstract = {In recent years, robot-assisted surgery has been increasingly adopted by surgeons. However, the use of such robots within the operating room faces challenges due to limitations such as the large footprint and stationary nature of the traditional surgeon console. This paper presents a portable, console-free teleoperation architecture for the da Vinci Research Kit using a Meta Quest 3s. Recent prior mixed reality approaches relied on hand-tracking using a Microsoft HoloLens 2. Our system takes inspiration from such approaches but utilizes handheld controllers for instrument and endoscope control. We evaluated the system against the standard MTM through a pilot user study assessing instrument manipulation (peg transfer) and camera navigation. The VR interface outperformed the MTM in camera manipulation, reducing task time by an average of 14.7 ± 3.4 s. Conversely, the VR system was slower for peg transfer (7.1 ± 5.3 s deficit). Despite a large latency of 375 ms in the endoscope video display, the system maintained usability, with performance deficits lower than some prior VR benchmarks. These findings suggest that with further development and reduced video latency, a controller-based VR system could offer a viable, lightweight alternative to traditional consoles.},
+}
+
 @article{Huang2026failure,
   author = {Huang, Zhefeng and Cai, Yilin and Patel, Ankit and Hajiha, Mohammad and Browne, Brendan and Chen, Yue},
   title = {Failure Detection for Surgical Robot Imitation Policies via Flow-Matching World Modeling},
@@ -803,7 +822,7 @@
   research_field = {AU},
   peer_reviewed = {yes},
   dvrk_site = {GT},
-  dvrk_cites = {Haworth2025SutureBotAP and Kazanzides2014 and Lin2024Worlda and Moghani2025Sufiabc and Thompson2025EarlyFD and zbinden2025cosmossurgdvrk},
+  dvrk_cites = {Haworth2025SutureBotAP and Hwang2020 and Kazanzides2014 and Lin2024Worlda and Moghani2025Sufiabc and Thompson2025EarlyFD and zbinden2025cosmossurgdvrk},
   date_added = {2026-08-17},
   abstract = {Imitation learning has shown increasing promise for autonomous robotic surgery, yet safe deployment remains challenging due to the safety-critical nature of surgical tasks and the complexity and variability of surgical environments. To address this, we introduce FoMo-FD (Flow-Matching World Model for Failure Detection), a failure detection method that learns nominal short-horizon visual dynamics with an action-conditioned flow-matching world model. FoMo-FD scores the inverse-transport nonconformity of observed endpoint latents, enabling window-level detection of visual-action inconsistencies without requiring failure demonstrations. Detection thresholds are obtained by conformal calibration on successful executions. We evaluate FoMo-FD on four surgically relevant manipulation tasks with twenty failure modes across simulation and real-world experiments using the da Vinci Research Kit (dVRK). Results show that FoMo-FD outperforms observation-level anomaly baselines and a prediction-error variant of the same world model, with the wrist-camera view achieving the strongest performance, including a 96.6% failure detection rate at a 1.3% false alarm rate.},
 }
@@ -1531,6 +1550,23 @@
   abstract = {Unlike most intensely physical pursuits, surgical robotic teleoperation training focuses primarily on task outcomes rather than surgeon body posture or biomechanics during task completion. Toward the question of the role of biomechanics in surgical expertise, we sought to characterize the articular motion of expert teleoperators as compared to novice users. Twenty-seven novices and nine experts completed a non-medical cylinder-on-peg transfer task while their upper limb biomechanics were recorded via motion trackers. During more difficult motions, experts stabilized their wrist motion more than novices, while maintaining adequate range of motion in their shoulder and elbow and completing the task significantly faster than novices. This marker of expertise suggests the importance of attention to user biomechanics during teleoperation of surgical robots.},
 }
 
+@misc{Yang2026friction,
+  author = {Yang, Hao and Wu, Jie Ying},
+  title = {Friction Compensation for Improved Sensorless Force Estimation in {dVRK-Si}},
+  year = {2026},
+  doi = {10.48550/ARXIV.2612.35981},
+  url = {https://arxiv.org/abs/2612.35981},
+  arxiv = {https://arxiv.org/abs/2612.35981},
+  howpublished = {arXiv preprint arXiv:2612.35981},
+  research_field = {HW and TR},
+  data_type = {KD and RI},
+  peer_reviewed = {no},
+  dvrk_site = {VU},
+  dvrk_cites = {Argin2024daVinciRK and Fontanelli2017b and Kazanzides2014 and Martuscelli2026Dithering and Shahzada2016a and Wang2019c and WuISMR2021a and Xu2025 and Yang2024 and Yang2025TMRB and Yilmaz2020 and Zhou2026towards},
+  date_added = {2026-12-27},
+  abstract = {Accurate tool–tissue force information can enable safer manipulation, haptic feedback, and quantitative tissue assessment in robot-assisted minimally invasive surgery, but adding distal force sensors to surgical instruments remains challenging. Sensorless force estimation instead infers interaction force from robot motion and measured joint effort. Recent work showed that learning-based sensorless force estimation methods that were effective on first-generation da Vinci Research Kit (dVRK) systems degrade substantially on the dVRK-Si. This paper presents a torque-space friction compensation and residual-filtering pipeline for improving sensorless force estimation on the dVRK-Si. Our method identifies joint friction from quasi-static excitation data, trains a friction-separated free-space torque model, applies friction compensation with velocity-dependent scaling, and then filters the remaining residual with a motion-dependent smoothed deadband and exponential moving average. On low-speed contact datasets, friction compensation reduces force-magnitude RMSE from 5.81 N to 1.30 N. On a fast/slow hybrid teleoperation dataset, our method reduces RMSE from 2.36 N to 1.22 N and reduces the spurious force estimates during free-space motion from 67% to 11%. In silicone-phantom palpation, our method reduces mean contact force-magnitude RMSE from 6.65 N to 1.46 N and provides tissue stiffness estimates that are more consistent with the force/torque sensor reference. These results suggest that friction compensation, combined with causal residual filtering, can improve dVRK-Si force estimation and enable tissue characterization.},
+}
+
 @article{Liang2026Vivoa,
   author = {Zekai Liang and Nikita Thareja and Peihan Zhang and Calvin Joyce and Soofiyan Atar and Florian Richter and Garth Jacobsen and Shanglei Liu and Ryan Broderick and Michael Yip},
   title = {In vivo feasibility study of humanoid robots in surgery},
@@ -1714,6 +1750,24 @@
   dvrk_cites = {Ho2026diffusion and Huang2023DemonstrationGuidedRL and Long2025 and xu2021surrol},
   date_added = {2026-08-17},
   abstract = {The paradigm of robot-assisted surgery is shifting toward data-driven autonomy, where policies learned via Reinforcement Learning (RL) or Imitation Learning (IL) enable the execution of complex tasks. However, these ``black-box"policies often lack formal safety guarantees, a critical requirement for clinical deployment. In this paper, we propose the Safety-guaranteed Surgical Policy (SSP) framework to bridge the gap between data-driven generality and formal safety. We utilize Neural Ordinary Differential Equations (Neural ODEs) to learn an uncertainty-aware dynamics model from demonstration data. This learned model underpins a robust Control Barrier Function (CBF) safety controller, which minimally alters the actions of a surgical policy to ensure strict safety under uncertainty. Our controller enforces two constraint categories: behavioral constraints (restricting the task space of the agent) and spatial constraints (defining surgical no-go zones). We instantiate the SSP framework with surgical policies derived from RL, IL and Control Lyapunov Functions (CLF). Validation on in both the SurRoL simulation and da Vinci Research Kit (dVRK) demonstrates that our method achieves a near-zero constraint violation rate while maintaining high task success rates compared to unconstrained baselines.},
+}
+
+@phdthesis{Hu2026demonstrations,
+  author = {Hu, Yi},
+  title = {Surgical Robot Learning from Human Demonstrations},
+  school = {University of Alberta},
+  year = {2026},
+  publisher = {University of Alberta Library},
+  doi = {10.7939/84565},
+  url = {https://doi.org/10.7939/84565},
+  openaccesspdf = {https://ualberta.scholaris.ca/bitstreams/fe5c3b41-e4f3-40bb-a086-a40ecee3b2b4/download},
+  research_field = {AU and TR},
+  data_type = {ED and KD and RI and SD},
+  peer_reviewed = {thesis},
+  dvrk_site = {UA},
+  dvrk_cites = {Attanasio2020 and Chiu2021Bimanual and Chiu2022Markerless and Chua2021Force and Fan2024Learna and Haidegger2019a and Hu2025Pretraining and Hu2026ImperfectDemos and Huang2023DemonstrationGuidedRL and Jackson2017 and Karimi2024Rewarda and Kazanzides2014 and Krishnan2019 and Liu2016 and Long2025 and McKinley2015b and McKinley2016b and Munawar2022Open and Nagy2018e and Ou2023Simtoreal and Ou_2025 and Pore2021Learning and Qian2018a and Richter2019a and Selvaggio2019a and Sen2016 and Shin2019b and Thananjeyan2017b and Zhong2019 and xu2021surrol and yu2024orbit},
+  date_added = {2026-12-27},
+  abstract = {This thesis investigates how robotic surgical systems can efficiently acquire and generalize manipulation skills through Learning from Demonstration (LfD), even under severe data scarcity and uncertainty. Inspired by the apprenticeship model of surgical training—“see one, do one, teach one”—we explore how robots can learn surgical task execution from expert demonstrations and gradually extend this capability to less curated and non-surgical data sources. Our goal is to develop a scalable and generalizable learning paradigm that bridges the gap between limited expert surgical data and abundant human activity data. We first study autonomous ultrasound scanning as a structured exemplar of high-quality demonstration learning. By leveraging consistent and noise-free expert demonstrations, we develop a precise motion learning and control framework that enables reliable scanning behavior under controlled conditions. This stage establishes the foundation of demonstration-based robotic learning in surgical contexts. Building upon this, we address the challenge of imperfect and variable demonstrations that naturally arise in real-world surgical settings. We introduce a probabilistic learning framework based on a Donut mixture model and RANSAC-based outlier rejection to extract robust motion intent from heterogeneous and partially erroneous demonstrations. This framework demonstrates how surgical robots can maintain stable learning performance despite noisy or inconsistent data, thus relaxing the dependency on ideal demonstrations. Finally, we extend the paradigm beyond surgical data by exploring the feasibility of learning from human Activities of Daily Living (ADL). We propose a cross-domain transfer learning framework based on successor feature learning and generalized policy improvement (GPI), which captures transferable coordination and manipulation patterns from large-scale human activity datasets. These representations are then adapted to surgical task domains, enabling data-efficient policy transfer without additional expert supervision. Through this progressive exploration—from perfect surgical demonstrations to imperfect and cross-domain human data—this thesis presents a unified framework for scalable, data-efficient, and generalizable robotic surgical skill acquisition. The proposed methods collectively demonstrate a pathway toward autonomous surgical systems that can learn safely and effectively from diverse human demonstrations, advancing the long-term goal of data-driven surgical autonomy.},
 }
 
 @inbook{Ding2024towards,

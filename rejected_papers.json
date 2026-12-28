@@ -282,5 +282,25 @@
   {
     "doi": "10.48550/arxiv.2612.08226",
     "title": "SlipWM: A Transmission-Aware World Model for Robotic Colonoscopy"
+  },
+  {
+    "doi": "10.48550/arxiv.2612.30969",
+    "title": "hudini: Recovering da Vinci Xi System State from the Heads-Up Display in Surgical Video"
+  },
+  {
+    "doi": "10.48550/arxiv.2612.33033",
+    "title": "EndoNav-RSI: Decision-Level Attribution of Autonomy in Self-Improving Robotic Endoscopy"
+  },
+  {
+    "doi": "10.48550/arxiv.2612.37938",
+    "title": "From Passive Phantoms to Sensorized Testbeds: Physical Simulators for Robot-Assisted Surgery"
+  },
+  {
+    "doi": "10.48550/arxiv.2612.23371",
+    "title": "Rollout or Routine? A Frozen V-JEPA Predictor versus Workflow Priors for Surgical Step Anticipation"
+  },
+  {
+    "doi": "10.1109/lra.2026.3764834",
+    "title": "Hi-SCoPE: Hierarchical Surgical Action Canonicalization for Policy Learning in the Endoscopic Camera Frame"
   }
 ]
